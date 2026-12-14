@@ -1,0 +1,17 @@
+{
+  "versionCode": 10,
+  "versionName": "1.8",
+  "minSdk": 23,
+  "sizeBytes": 7714499,
+  "sha256": "d19ce929a0f4357a6076b3693837ddb46791b16c4d1c34a03396c8c7b5ee6851",
+  "forceUpdate": false,
+  "apkUrls": [
+    "https://aka.doubaocdn.com/s/oxfRZUx2tB"
+  ],
+  "changelog": [
+    "新增「检查更新」：App 内直接下载安装新版本，不用卸载重装",
+    "新增远程参数：默认值与四档预设可在云端调整，改数值不必发版",
+    "底层 Media3 升级到 1.11.1，导出链路更稳",
+    "支持 Android 6.0 及以上"
+  ]
+}
