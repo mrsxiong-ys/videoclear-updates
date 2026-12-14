@@ -1,0 +1,19 @@
+{
+  "updated": "2026-12-14",
+  "defaults": {
+    "dehaze": 65,
+    "sharpen": 35,
+    "clarity": 10,
+    "lift": 8,
+    "temp": 0,
+    "saturation": 0.15,
+    "contrast": 0.55,
+    "clarityGain": 1.0
+  },
+  "presets": {
+    "light": [45, 20, 8, 6, 0],
+    "standard": [65, 35, 10, 8, 0],
+    "strong": [85, 55, 12, 8, 0],
+    "super": [55, 40, 15, 6, -3]
+  }
+}
